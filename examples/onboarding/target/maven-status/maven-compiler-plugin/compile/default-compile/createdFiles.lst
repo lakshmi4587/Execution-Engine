@@ -1,0 +1,4 @@
+com\company\onboarding\CrashSimulator.class
+com\company\onboarding\EmployeeOnboardingWorkflow.class
+com\company\onboarding\OnboardingRequest.class
+com\company\onboarding\SimulatedCrashException.class

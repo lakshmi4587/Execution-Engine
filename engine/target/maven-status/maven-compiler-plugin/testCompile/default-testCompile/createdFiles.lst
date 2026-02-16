@@ -1,0 +1,3 @@
+com\company\durable\DurableEngineBehaviorTest.class
+com\company\durable\DurableEngineBehaviorTest$InMemoryStepStore.class
+com\company\durable\DurableEngineBehaviorTest$InMemoryStepStore$Entry.class
